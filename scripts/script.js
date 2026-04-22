@@ -13,8 +13,8 @@ document.getElementById("toggle").onclick = () =>{
 }
 
     document.getElementById("form").onsubmit = (e) =>{
-        let email = document.getElementById("email").value;
-        let senha = document.getElementById("senha").value;
+        let email = document.getElementById("InputEmail1").value;
+        let senha = document.getElementById("InputPassword1").value;
         let mensagem = document.getElementById("mensagem");
 
         mensagem.innerHTML = "";
